@@ -17,11 +17,11 @@
                 "id": 514553345,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T14:41:41Z",
-                "open_issues": 2259,
+                "last_commit": "2026-11-29T13:34:58Z",
+                "open_issues": 2270,
                 "owner": "OrcaSlicer",
                 "repo": "OrcaSlicer",
-                "stars": 16681,
+                "stars": 16705,
                 "topics": [
                   "3d-printer",
                   "3d-printing",
@@ -130,7 +130,7 @@
                 "open_issues": 107,
                 "owner": "AtsushiSakai",
                 "repo": "PythonRobotics",
-                "stars": 30993,
+                "stars": 30994,
                 "topics": [
                   "algorithm",
                   "animation",
@@ -168,7 +168,7 @@
                 "open_issues": 105,
                 "owner": "stack-of-tasks",
                 "repo": "pinocchio",
-                "stars": 3891,
+                "stars": 3893,
                 "topics": [
                   "analytical-derivatives",
                   "automatic-differentiation",
@@ -207,7 +207,7 @@
                 "open_issues": 21,
                 "owner": "loco-3d",
                 "repo": "crocoddyl",
-                "stars": 1336,
+                "stars": 1337,
                 "topics": [
                   "code-generation",
                   "conda",
@@ -243,11 +243,11 @@
                 "id": 970467647,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T22:20:25Z",
-                "open_issues": 505,
+                "last_commit": "2026-11-29T08:13:39Z",
+                "open_issues": 502,
                 "owner": "newton-physics",
                 "repo": "newton",
-                "stars": 6009,
+                "stars": 6010,
                 "topics": [
                   "newton-physics",
                   "nvidia-warp",
@@ -273,7 +273,7 @@
                 "open_issues": 88,
                 "owner": "google-deepmind",
                 "repo": "mujoco_playground",
-                "stars": 2353,
+                "stars": 2356,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -291,10 +291,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T08:12:22Z",
-                "open_issues": 411,
+                "open_issues": 426,
                 "owner": "isaac-sim",
                 "repo": "IsaacLab",
-                "stars": 8743,
+                "stars": 8751,
                 "topics": [
                   "isaac-sim",
                   "omniverse-kit-extension",
@@ -316,11 +316,11 @@
                 "id": 712225112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T00:51:00Z",
-                "open_issues": 159,
+                "last_commit": "2026-11-28T23:33:38Z",
+                "open_issues": 163,
                 "owner": "Genesis-Embodied-AI",
                 "repo": "genesis-world",
-                "stars": 30331,
+                "stars": 30334,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -345,10 +345,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-30T02:29:40Z",
-                "open_issues": 491,
+                "open_issues": 492,
                 "owner": "facebookresearch",
                 "repo": "sam2",
-                "stars": 20252,
+                "stars": 20256,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -392,7 +392,7 @@
                 "open_issues": 406,
                 "owner": "nerfstudio-project",
                 "repo": "gsplat",
-                "stars": 5977,
+                "stars": 5979,
                 "topics": [
                   "gaussian-splatting"
                 ]
@@ -507,7 +507,7 @@
                 "open_issues": 118,
                 "owner": "openvla",
                 "repo": "openvla",
-                "stars": 7358,
+                "stars": 7362,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -528,7 +528,7 @@
                 "open_issues": 382,
                 "owner": "Physical-Intelligence",
                 "repo": "openpi",
-                "stars": 14792,
+                "stars": 14794,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -546,10 +546,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T22:53:19Z",
-                "open_issues": 339,
+                "open_issues": 341,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8423,
+                "stars": 8424,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -577,7 +577,7 @@
                 "open_issues": 50,
                 "owner": "leggedrobotics",
                 "repo": "rsl_rl",
-                "stars": 3170,
+                "stars": 3171,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -639,11 +639,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T03:32:01Z",
-                "open_issues": 1054,
+                "last_commit": "2026-11-29T15:10:33Z",
+                "open_issues": 1073,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29136,
+                "stars": 29151,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:33:43.682Z"
@@ -675,7 +675,7 @@
             "open_issues": 93,
             "owner": "TheRobotStudio",
             "repo": "SO-ARM100",
-            "stars": 8248,
+            "stars": 8257,
             "topics": []
           },
           "first_seen": "2026-08-28T18:33:43.682Z"
@@ -696,7 +696,7 @@
             "open_issues": 14,
             "owner": "SIGRobotics-UIUC",
             "repo": "LeKiwi",
-            "stars": 1529,
+            "stars": 1530,
             "topics": []
           },
           "first_seen": "2026-08-28T18:33:43.682Z"
@@ -738,7 +738,7 @@
             "open_issues": 32,
             "owner": "apirrone",
             "repo": "Open_Duck_Mini",
-            "stars": 4803,
+            "stars": 4809,
             "topics": []
           },
           "first_seen": "2026-08-28T18:33:43.682Z"
@@ -765,7 +765,7 @@
             "open_issues": 107,
             "owner": "AtsushiSakai",
             "repo": "PythonRobotics",
-            "stars": 30993,
+            "stars": 30994,
             "topics": [
               "algorithm",
               "animation",
@@ -803,7 +803,7 @@
             "open_issues": 2,
             "owner": "mithi",
             "repo": "robotics-coursework",
-            "stars": 5404,
+            "stars": 5405,
             "topics": [
               "algorithm",
               "algorithms",
@@ -858,7 +858,7 @@
             "open_issues": 11,
             "owner": "ahundt",
             "repo": "awesome-robotics",
-            "stars": 1532,
+            "stars": 1533,
             "topics": [
               "awesome",
               "awesome-list",
@@ -900,7 +900,7 @@
             "open_issues": 7,
             "owner": "haoranD",
             "repo": "Awesome-Embodied-AI",
-            "stars": 539,
+            "stars": 540,
             "topics": [
               "awesome",
               "awesome-list",
@@ -992,7 +992,7 @@
             "open_issues": 286,
             "owner": "fffaraz",
             "repo": "awesome-cpp",
-            "stars": 74667,
+            "stars": 74685,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1023,10 +1023,10 @@
             "language": null,
             "license": "Unlicense",
             "last_commit": "2026-10-10T10:02:00Z",
-            "open_issues": 35,
+            "open_issues": 39,
             "owner": "nhivp",
             "repo": "Awesome-Embedded",
-            "stars": 9378,
+            "stars": 9380,
             "topics": [
               "ai",
               "autosar",
@@ -1067,7 +1067,7 @@
             "open_issues": 40,
             "owner": "kitspace",
             "repo": "awesome-electronics",
-            "stars": 8405,
+            "stars": 8408,
             "topics": [
               "altium",
               "awesome",
@@ -1125,7 +1125,7 @@
             "open_issues": 39,
             "owner": "m2n037",
             "repo": "awesome-mecheng",
-            "stars": 1773,
+            "stars": 1772,
             "topics": [
               "altair",
               "ansys",
@@ -1184,10 +1184,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T10:34:05Z",
-            "open_issues": 32,
+            "open_issues": 31,
             "owner": "modelcontextprotocol",
             "repo": "servers",
-            "stars": 92315,
+            "stars": 92345,
             "topics": []
           },
           "first_seen": "2026-08-28T18:33:43.682Z"
@@ -1208,7 +1208,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74929,
+            "stars": 74937,
             "topics": []
           },
           "first_seen": "2026-08-28T18:33:43.682Z"
@@ -1239,7 +1239,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:23:59.079Z",
+    "last_updated": "2026-11-29T15:26:29.929Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome mechatronics books, courses and software.",
